@@ -19,7 +19,7 @@ $$('[data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.w
 const qs=new URLSearchParams(location.search);
 const IC=(n,c='')=>`<svg class="i ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 
-const EMAIL='11ahemdalshalafi@gmail.com',SAAS='https://aqarsmart.com/saas-signup';
+const EMAIL='11ahemdalshalafi@gmail.com',SAAS='https://ruzmh.com';
 
 try{const t=localStorage.getItem('pf_theme');if(t)document.documentElement.dataset.theme=t}catch{}
 const thb=$('#theme');if(thb)thb.onclick=()=>{const r=document.documentElement,n=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('pf_theme',n)}catch{}};

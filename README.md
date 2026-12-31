@@ -2,7 +2,7 @@
 
 مشاريعي من 2016 إلى اليوم: مواقع وتطبيقات وألعاب عربية (RTL) بـ HTML/CSS/JavaScript بدون أي مكتبات، وأنظمة ومنصات على Frappe/ERPNext. افتح `index.html` داخل أي مجلد أو شغّل `python3 -m http.server`.
 
-**المنصات والأنظمة:** [منصة SaaS للفواتير والمبيعات](https://aqarsmart.com/saas-signup) · أنظمة ERPNext وFrappe (انظر [معرض الأعمال](portfolio-website/projects.html)).
+**المنصات والأنظمة:** [منصة SaaS للفواتير والمبيعات](https://ruzmh.com) · أنظمة ERPNext وFrappe (انظر [معرض الأعمال](portfolio-website/projects.html)).
 
 | المجلد | الوصف |
 |---|---|
@@ -13,7 +13,7 @@
 | [games](games) | 13 لعبة بسيطة: إكس أو، ذاكرة، ثعبان، تخمين، حجر ورقة مقص، اضرب الخلد، 2048 |
 | [clinic-website](clinic-website) | مجمّع طبي (5 صفحات: أقسام، أطباء، حجز مواعيد) |
 | [law-firm-website](law-firm-website) | مكتب محاماة (5 صفحات: مجالات، فريق، طلب استشارة) |
-| [رزمة](https://ruzmh.com) | برنامج فواتير ومحاسبة متوافق مع زاتكا |
+| [real-estate-website](real-estate-website) | مكتب عقاري (5 صفحات: عقارات بفلاتر، تفاصيل، حاسبة تمويل) |
 | [hospital-system](hospital-system) | نظام إدارة مستشفى (ويب): مرضى، مواعيد، أسرّة، صيدلية، فواتير |
 | [pos-desktop](pos-desktop) | نظام نقاط بيع لسطح المكتب (لقطات + واجهة) |
 | [apps](apps) | 8 تطبيقات ويب صغيرة: مهام، حاسبة، بومودورو، مصروفات، ملاحظات، اختبار، محوّل وحدات، مولّد كلمات مرور |
